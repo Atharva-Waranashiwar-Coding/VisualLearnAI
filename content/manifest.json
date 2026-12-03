@@ -90,7 +90,7 @@
         "answer": 0
       },
       "video": "./videos/interview-scale.mp4",
-      "published_at": "2026-12-02"
+      "published_at": "2026-12-03"
     },
     {
       "id": "system-cache",
@@ -113,7 +113,7 @@
         "answer": 0
       },
       "video": "./videos/system-cache.mp4",
-      "published_at": "2026-12-02"
+      "published_at": "2026-12-03"
     },
     {
       "id": "ai-agent",
@@ -136,7 +136,7 @@
         "answer": 0
       },
       "video": "./videos/ai-agent.mp4",
-      "published_at": "2026-12-02"
+      "published_at": "2026-12-03"
     },
     {
       "id": "software-index",
@@ -159,7 +159,7 @@
         "answer": 0
       },
       "video": "./videos/software-index.mp4",
-      "published_at": "2026-11-28"
+      "published_at": "2026-12-03"
     },
     {
       "id": "interview-debug",

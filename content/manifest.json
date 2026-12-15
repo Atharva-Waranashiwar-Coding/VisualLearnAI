@@ -21,7 +21,7 @@
         "answer": 0
       },
       "video": "./videos/system-lb.mp4",
-      "published_at": "2026-12-14"
+      "published_at": "2026-12-15"
     },
     {
       "id": "ai-rag",
@@ -44,7 +44,7 @@
         "answer": 0
       },
       "video": "./videos/ai-rag.mp4",
-      "published_at": "2026-12-14"
+      "published_at": "2026-12-15"
     },
     {
       "id": "software-api",
@@ -67,7 +67,7 @@
         "answer": 0
       },
       "video": "./videos/software-api.mp4",
-      "published_at": "2026-12-10"
+      "published_at": "2026-12-15"
     },
     {
       "id": "interview-scale",
@@ -182,7 +182,7 @@
         "answer": 0
       },
       "video": "./videos/interview-debug.mp4",
-      "published_at": "2026-12-14"
+      "published_at": "2026-12-15"
     }
   ]
 }
